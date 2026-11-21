@@ -372,3 +372,6 @@ sub { font-size: 0.7em; line-height: 0; }
   .is-ready .hero__sub, .is-ready .hero .pill--dark { transition-duration: 200ms; transition-delay: 0s; }
   .pill, .pill__icon--down { transition-duration: 0.01ms; }
 }
+
+/* a lone card in "Smaller builds" sits centered instead of leaving an empty column */
+.mini:only-child { grid-column: 1 / -1; justify-self: center; width: 100%; max-width: 560px; }
