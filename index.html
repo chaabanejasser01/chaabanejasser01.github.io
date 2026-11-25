@@ -184,45 +184,9 @@
 
     <!-- ============ PROJECTS ============ -->
     <section class="sheet float projects" id="projects" aria-labelledby="projects-title">
-      <h2 class="lead" id="projects-title" data-blur>Robots that coordinate, navigate and grasp, <span class="dim">and the smaller builds around them.</span></h2>
+      <h2 class="lead" id="projects-title" data-blur>Robots that sort, navigate and grasp, <span class="dim">and the smaller builds around them.</span></h2>
 
       <article class="feature">
-        <div class="feature__media feature__media--diagram" data-parallax="-0.04">
-          <svg class="flow" viewBox="0 0 640 400" role="img" aria-labelledby="flow-title flow-desc">
-            <title id="flow-title">LLM fleet coordination architecture</title>
-            <desc id="flow-desc">An operator types a mission in a chatbot. An LLM planner splits it into tasks and assigns them to AGVs. A plan verifier checks every plan and sends rejected plans back for replanning. Approved tasks go to a fleet of 2 to 6 AGVs running ROS 2 and Nav2, which report position and battery back to the planner.</desc>
-            <defs>
-              <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="flow__head"/></marker>
-            </defs>
-            <g class="flow__box"><rect x="30" y="34" width="250" height="84" rx="16"/><text x="155" y="70" class="flow__t">Operator chatbot</text><text x="155" y="94" class="flow__s">Mission in natural language</text></g>
-            <g class="flow__box"><rect x="360" y="34" width="230" height="84" rx="16"/><text x="475" y="70" class="flow__t">LLM planner</text><text x="475" y="94" class="flow__s">Splits tasks, picks the AGV</text></g>
-            <g class="flow__box flow__box--key"><rect x="360" y="160" width="230" height="84" rx="16"/><text x="475" y="196" class="flow__t">Plan verifier</text><text x="475" y="220" class="flow__s">JSON schema, zones, battery</text></g>
-            <g class="flow__box"><rect x="30" y="290" width="580" height="84" rx="16"/><text x="56" y="326" class="flow__t flow__start">ROS 2 + Nav2 fleet</text><text x="56" y="350" class="flow__s flow__start">2 to 6 AGVs in Gazebo</text>
-              <g class="flow__agv"><rect x="330" y="314" width="36" height="36" rx="8"/><rect x="376" y="314" width="36" height="36" rx="8"/><rect x="422" y="314" width="36" height="36" rx="8"/><rect x="468" y="314" width="36" height="36" rx="8"/><rect x="514" y="314" width="36" height="36" rx="8" class="flow__agv--off"/><rect x="560" y="314" width="36" height="36" rx="8" class="flow__agv--off"/></g>
-            </g>
-            <path d="M280 76H354" class="flow__line" marker-end="url(#arr)"/>
-            <path d="M475 118V154" class="flow__line" marker-end="url(#arr)"/>
-            <path d="M590 202H612V76H596" class="flow__line flow__line--dash" marker-end="url(#arr)"/>
-            <text x="0" y="0" class="flow__s flow__note" transform="translate(628 139) rotate(90)">rejected</text>
-            <path d="M475 244V284" class="flow__line" marker-end="url(#arr)"/>
-            <text x="487" y="270" class="flow__s flow__note flow__start">approved tasks</text>
-            <path d="M320 290V104H354" class="flow__line flow__line--dash" marker-end="url(#arr)"/>
-            <text x="308" y="210" class="flow__s flow__note flow__end">position, battery</text>
-          </svg>
-        </div>
-        <div class="feature__text" data-parallax="0.04">
-          <p class="meta">Aug 2026, Nexor Robotics internship, simulation</p>
-          <h3 class="feature__title" data-blur>LLM coordination of an AGV fleet</h3>
-          <p>An operator types a mission in plain language. An LLM splits it into tasks and assigns them to a fleet of 2 to 6 AGVs, based on each robot's position and battery level.</p>
-          <p>Every plan goes through a verifier first (strict JSON schema, zone conflicts, low battery, unreachable zones), so the model never drives the robots directly. When an AGV runs low or fails, its tasks move to the others.</p>
-          <p>I also designed the AGV from scratch: CAD chassis, URDF/Xacro, 2D LiDAR, camera and odometry, navigated with Nav2.</p>
-          <ul class="tags" aria-label="Technologies">
-            <li>ROS2</li><li>Nav2</li><li>Gazebo</li><li>URDF/Xacro</li><li>LLM</li><li>JSON</li><li>Multi-robot</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="feature feature--flip">
         <div class="feature__media" data-parallax="-0.04">
           <video controls preload="none" playsinline muted poster="assets/baggage-poster.jpg" aria-label="Simulation of a UR20 arm with a suction cup loading checked bags from a conveyor into flight carts, Gazebo and MoveIt 2 side by side, shown at 4x speed">
             <source src="assets/baggage-demo.mp4" type="video/mp4">
@@ -243,7 +207,7 @@
         </div>
       </article>
 
-      <article class="feature">
+      <article class="feature feature--flip">
         <div class="feature__media" data-parallax="-0.04">
           <video controls preload="none" playsinline muted poster="assets/amr-poster.jpg" aria-label="Simulation of the autonomous mobile robot driving a planned path in Gazebo, with RViz costmaps, shown at 4x speed">
             <source src="assets/amr-demo.mp4" type="video/mp4">
@@ -264,7 +228,7 @@
         </div>
       </article>
 
-      <article class="feature feature--flip">
+      <article class="feature">
         <div class="feature__media" data-parallax="-0.04">
           <video controls preload="none" playsinline muted poster="assets/pick-place-poster.jpg" aria-label="Simulation of a UR10e arm with a 3-finger gripper picking a randomly oriented part off a conveyor and dropping it in a bin, shown at 2.5x speed">
             <source src="assets/pick-place-demo.mp4" type="video/mp4">
@@ -307,14 +271,6 @@
       <div class="block">
         <h3 class="block__title" data-blur>Experience</h3>
         <ol class="timeline">
-          <li class="step">
-            <p class="step__when">Aug 2026</p>
-            <div>
-              <h4 class="step__what" data-blur>Nexor Robotics, Sahloul</h4>
-              <p class="step__role">Robotics engineering intern, LLM-based coordination of autonomous mobile robots</p>
-              <p class="step__text">Designed an industrial AGV for ROS2 and Gazebo, and built the chatbot, LLM planner and plan verifier that assign missions to a fleet of 2 to 6 AGVs.</p>
-            </div>
-          </li>
           <li class="step">
             <p class="step__when">Jul 2026</p>
             <div>
