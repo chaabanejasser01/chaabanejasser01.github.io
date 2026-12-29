@@ -1,0 +1,1 @@
+import{_ as e,g as r,h as n}from"./SiteBadge-CGQ8mc-o.js";import{t}from"./ProjectPage-CD_d6WaL.js";var i=e(),a=r(),o=n();a.createRoot(document.getElementById(`root`)).render(o.jsx(i.StrictMode,{children:o.jsx(t,{slug:`pick-place`})}));
