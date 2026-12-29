@@ -1,0 +1,1 @@
+import{_ as e,g as r,h as n}from"./SiteBadge-CQhEkyv1.js";import{t}from"./ProjectPage-BauB38g_.js";var i=e(),a=r(),o=n();a.createRoot(document.getElementById(`root`)).render(o.jsx(i.StrictMode,{children:o.jsx(t,{slug:`fleet`})}));
